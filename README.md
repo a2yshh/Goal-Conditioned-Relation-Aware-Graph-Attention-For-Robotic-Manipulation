@@ -1,6 +1,6 @@
 ﻿# Goal-Conditioned Relation-Aware Graph Attention for Robotic Manipulation
 
-This project trains a graph transformer to predict robot actions from simulator state and a discrete task goal. It uses demonstrations from nine tasks in [LIBERO-Goal](https://github.com/Lifelong-Robot-Learning/LIBERO), ranging from opening a cabinet drawer to placing objects on a stove or rack. The notebooks cover scene-graph extraction, imitation learning, attention visualization, and one-step simulator diagnostics.
+This project proposes a goal-conditioned, relation-aware Graph Transformer that trains a Graph Transformer on the active manipulation objective to predict robot actions and study whether Transformer attention can be redistributed across objects in a scene conditioned on the manipulation objective. It uses demonstrations from nine tasks in [LIBERO-Goal](https://github.com/Lifelong-Robot-Learning/LIBERO), ranging from opening a cabinet drawer to placing objects on a stove or rack. The notebooks cover scene-graph extraction, imitation learning, attention visualization, and one-step simulator diagnostics.
 
 ## 3D demonstrations
 
