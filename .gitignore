@@ -1,0 +1,30 @@
+# Local research data, immutable originals, and generated runs
+/archive/
+/data/
+/outputs/
+/third_party/
+
+# Model checkpoints and large dataset formats
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.hdf5
+*.h5
+*.npz
+
+# Local Python, Jupyter, and editor state
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
